@@ -1,0 +1,6 @@
+{
+  "name": "Lunar Lander Game",
+  "description": "A classic Lunar Lander game built with React, TypeScript, and Tailwind CSS. Control your spacecraft to land safely on the moon's surface.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
